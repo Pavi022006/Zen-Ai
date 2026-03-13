@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Product Launch Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Auth helpers for profile/logout -->
+    <script src="auth.js"></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <header class="glass-panel">
+            <div class="logo-wrapper">
+                <div class="logo-icon">🚀</div>
+                <h1>AI Product Launch <span>Engine</span></h1>
+            </div>
+            <p>Upload a product photo — we'll make it professional, then generate your 8-step e-commerce launch package.
+            </p>
+        </header>
+
+        <main class="main-content" style="display: block; gap: unset;">
+
+            <!-- Top Row: Base Launch Flow -->
+            <div class="top-row" style="display: flex; gap: 2rem; margin-bottom: 2rem;">
+                <!-- Left Panel: Input -->
+                <section class="input-panel glass-panel" style="flex: 1; height: 600px;">
+                    <h2>1. Input Details</h2>
+
+                    <form id="launch-form" style="display: flex; flex-direction: column; height: calc(100% - 2.5rem);">
+
+                        <div class="form-group" style="flex: 1; display:flex; flex-direction:column;">
+                            <label for="image-upload">Product Photo</label>
+                            <div class="upload-area" id="drop-zone" style="flex: 1; min-height: 200px;">
+                                <input type="file" id="image-upload" name="image" accept="image/*" hidden>
+                                <div class="upload-placeholder" id="upload-placeholder">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="17 8 12 3 7 8"></polyline>
+                                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                                    </svg>
+                                    <span>Click or Drag product photo here</span>
+                                    <small>Background will be auto-enhanced</small>
+                                </div>
+                                <img id="image-preview" class="hidden" alt="Image Preview">
+                                <button type="button" id="remove-image" class="hidden">✕ Remove</button>
+                            </div>
+
+                            <!-- Image Comparison: Original vs Enhanced -->
+                            <div id="image-comparison" class="hidden">
+                                <div class="comparison-grid">
+                                    <div class="comparison-card">
+                                        <div class="comparison-label original-label">Original</div>
+                                        <img id="original-img" alt="Original Product Photo">
+                                    </div>
+                                    <div class="comparison-card enhanced-card">
+                                        <div class="comparison-label enhanced-label">✨ Enhanced</div>
+                                        <img id="enhanced-img" alt="Enhanced Professional Photo">
+                                        <div class="enhancing-overlay hidden" id="enhancing-overlay">
+                                            <div class="spinner"></div>
+                                            <span>Enhancing...</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <a id="download-enhanced" class="download-btn hidden">⬇ Download Enhanced Image</a>
+                            </div>
+                        </div>
+
+                        <div class="form-group" style="margin-top: 1rem; margin-bottom: 1rem;">
+                            <label for="product-description">Product Description <span>(Optional)</span></label>
+                            <textarea id="product-description" name="description" rows="3"
+                                placeholder="e.g., A handmade pure leather men's wallet in dark brown color with 6 card slots..."></textarea>
+                        </div>
+
+                        <button type="submit" id="generate-btn" class="primary-btn">
+                            <span class="btn-text">Generate Launch Package</span>
+                            <div class="spinner hidden" id="loading-spinner"></div>
+                        </button>
+                    </form>
+                </section>
+
+                <!-- Right Panel: Output -->
+                <section class="output-panel glass-panel" style="flex: 1.5; height: 600px;">
+                    <div class="output-header">
+                        <h2>2. Launch Package</h2>
+                        <button id="copy-btn" class="secondary-btn hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                            </svg>
+                            Copy to Clipboard
+                        </button>
+                    </div>
+
+                    <div class="output-content" id="output-content">
+                        <div class="empty-state">
+                            <div class="empty-icon">✨</div>
+                            <p>Submit your product details on the left and your AI-generated marketplace listing will
+                                appear
+                                here.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+        </main>
+
+        <!-- New Feature: Marketplace Listing Generator -->
+        <section class="marketplace-module glass-panel" style="margin-bottom: 2rem;">
+            <div class="output-header">
+                <div>
+                    <h2>3. Marketplace-Specific Listing Generator</h2>
+                    <p style="color: var(--text-muted); font-size: 0.9em;">Transform basic facts into highly-converting
+                        listings optimized for specific platforms.</p>
+                </div>
+            </div>
+
+            <div class="marketplace-grid" style="display: flex; gap: 2rem; margin-top: 1.5rem;">
+                <!-- Left: Product Details Input -->
+                <div class="marketplace-input" style="flex: 1;">
+                    <div class="form-group">
+                        <label for="market-product-details">Structured Product Details</label>
+                        <textarea id="market-product-details" class="input-modern" rows="12" placeholder="e.g. 
+- Name: Leather Wallet
+- Material: Pure Leather
+- Color: Dark Brown
+- Demographics: Men
+..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Platform Directory</label>
+                        <div id="platform-directory"
+                            style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; margin-top: 0.5rem;">
+                            <div class="platform-chip selected" data-platform="Amazon">Amazon</div>
+                            <div class="platform-chip selected" data-platform="Flipkart">Flipkart</div>
+                            <div class="platform-chip selected" data-platform="Meesho">Meesho</div>
+                            <div class="platform-chip selected" data-platform="Shopify">Shopify</div>
+                            <div class="platform-chip" data-platform="Ajio">Ajio</div>
+                            <div class="platform-chip" data-platform="Myntra">Myntra</div>
+                            <div class="platform-chip" data-platform="Etsy">Etsy</div>
+                            <div class="platform-chip" data-platform="eBay">eBay</div>
+                        </div>
+                        <small
+                            style="color: var(--text-muted); font-size: 0.8rem; display: block; margin-top: 0.5rem;">Click
+                            to toggle platforms. All selected platforms will generate simultaneously.</small>
+                    </div>
+                    <button id="btn-generate-market" class="primary-btn" style="width: 100%;">
+                        <span id="market-btn-text">Generate Listings & Validate</span>
+                        <div class="spinner hidden" id="market-spinner"></div>
+                    </button>
+                </div>
+
+                <!-- Right: Content Output Tabs -->
+                <div class="marketplace-output">
+                    <div class="tabs-header" id="market-tabs"
+                        style="display: flex; gap: 1rem; border-bottom: 1px solid var(--border-color); margin-bottom: 1rem;">
+                        <!-- Tabs injected via JS -->
+                    </div>
+
+                    <div class="tab-content-container" id="market-tab-content" style="position: relative;">
+                        <div class="empty-state">
+                            <div class="empty-icon">📈</div>
+                            <p>Generate listings to see platform-specific outputs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+﻿--- AI Product Launch Assistant ---
+
+Analyzing product and generating full launch package... (This may take 15-30 seconds)
+
+--- LAUNCH PACKAGE GENERATED SUCCESSFULLY ---
+Here is your complete marketplace-ready product launch package for the handmade pure leather men's wallet:
+
+---
+
+### **Step 1 ΓÇô Product Identification**
+
+*   **Product Type and Name:** Men's Wallet - "Handmade Pure Leather Men's Bifold Wallet"
+*   **Material, Color, and Possible Use Cases:**
+    *   **Material:** Pure Leather
+    *   **Color:** Dark Brown
+    *   **Use Cases:** Everyday personal use, carrying essential cards and cash, professional settings, casual outings, gifting for men (birthdays, anniversaries, corporate gifts).
+*   **Estimated Approximate Dimensions and Weight:**
+    *   **Dimensions (Closed):** Approximately 11.5 cm (Length) x 9 cm (Width) x 1.5 cm (Thickness)
+    *   **Weight:** Approximately 60 - 90 grams
+*   **Confidence Level for Identification:** High (10/10 - based on detailed description provided)
+
+### **Step 2 ΓÇô Marketplace Listing Creation**
+
+**Product Title (SEO optimized, 172 characters)**
+`[Your Brand Name] Premium Handmade Pure Leather Wallet for Men - Dark Brown | Slim Bifold Design | 6 Card Slots & 1 Cash Compartment | Stylish & Durable Gift`
+
+**5 Key Bullet Points**
+*   **AUTHENTIC PURE LEATHER:** Crafted from 100% genuine pure leather, offering superior durability, a luxurious feel, and a timeless aesthetic that ages beautifully over time.
+*   **ELEGANT DARK BROWN DESIGN:** Features a rich, deep dark brown color and a sleek bifold design, exuding a premium and sophisticated look perfect for any occasion.
+*   **OPTIMAL ORGANIZATION:** Designed for efficiency with 6 dedicated card slots to keep your essential cards secure and easily accessible, plus 1 spacious cash compartment for bills.
+*   **HANDMADE PRECISION & SLIM PROFILE:** Each wallet is meticulously handmade, ensuring exceptional quality and attention to detail. Its slim profile fits comfortably in front or back pockets without bulk.
+*   **IDEAL GIFT CHOICE:** A perfect present for men for any celebration ΓÇô be it birthdays, anniversaries, Father's Day, or corporate gifting. Comes ready to impress.
+
+**Detailed Product Description**
+Elevate your everyday carry with the `[Your Brand Name]` Premium Handmade Pure Leather Wallet, a perfect blend of style, functionality, and enduring quality. Meticulously crafted from 100% genuine pure leather, this wallet promises not just a luxurious feel but also remarkable durability that will gracefully evolve with time, developing a unique patina that tells your story.
+
+Drenched in an elegant dark brown hue, its sophisticated bifold design speaks volumes about understated class. The slim profile ensures it slides effortlessly into your pockets, maintaining a sleek silhouette without adding unnecessary bulk. Despite its compact form, it offers superior organization: featuring 6 precisely cut card slots to keep your debit, credit, and ID cards neatly arranged and readily available, alongside a generous single cash compartment for your banknotes.
+
+Every `[Your Brand Name]` wallet is a testament to skilled craftsmanship, handmade by artisans who pay close attention to every stitch and finish. This ensures you receive a product that is not only functional but also a piece of art. Whether for personal use or as a thoughtful gift, this wallet is designed to impress and serve for years to come. ItΓÇÖs more than just a wallet; itΓÇÖs an essential accessory for the modern man who values quality, style, and practicality.
+
+**Suggested Keywords for Search Ranking**
+pure leather wallet, men's leather wallet, dark brown wallet, handmade wallet, bifold wallet, slim wallet, premium wallet, stylish men's wallet, genuine leather wallet, card holder for men, cash compartment wallet, gift for men, durable wallet, elegant wallet, designer leather wallet.
+
+### **Step 3 ΓÇô Category Suggestion**
+
+*   **Amazon India Category:** Bags, Wallets & Luggage > Wallets > Men's Wallets
+*   **Flipkart Category:** Bags, Wallets & Belts > Wallets > Men's Wallets
+
+### **Step 4 ΓÇô Product Image Enhancement**
+
+*   **Background Removal Instructions:** All primary images should have a pure white background (RGB: 255, 255, 255) to meet marketplace standards and ensure professional presentation.
+*   **3-4 Additional Photo Angles to Capture:**
+    1.  **Front View (Closed):** The main hero shot, perfectly flat.
+    2.  **Inside View (Open):** Clearly showing all 6 card slots and the cash compartment, possibly with a few dummy cards to illustrate capacity.
+    3.  **Side View:** Demonstrating the slimness of the wallet, both when empty and with a few cards.
+    4.  **Back View:** To show any unique stitching or branding on the rear.
+    5.  **Texture Close-up:** A detailed macro shot highlighting the pure leather grain and handmade stitching.
+*   **2 Lifestyle Image Ideas Showing the Product in Use:**
+    1.  **Pocket Carry:** A man's hand subtly taking the wallet out of a back or front trouser pocket (e.g., denim or formal trousers), showing it in practical, everyday use.
+    2.  **Desk Setup:** The wallet lying open or closed on a professional desk alongside a laptop, smartphone, and perhaps a coffee mug, conveying a sophisticated work environment.
+*   **1-2 Infographic Style Images Explaining Key Features:**
+    1.  **Capacity Callout:** An image of the open wallet with clear text overlays and arrows pointing to "6 Card Slots" and "1 Cash Compartment."
+    2.  **Material & Dimensions:** An image detailing "100% Pure Leather" with a close-up texture, and callouts for the exact dimensions (e.g., 11.5cm L x 9cm W).
+
+### **Step 5 ΓÇô Packaging Design**
+
+*   **Ideal Packaging Type:** A sturdy, minimalist gift box made of recycled paperboard or thin cardboard, possibly with a matte finish. This enhances the "premium" and "handmade" feel.
+*   **Recommended Packaging Size (L ├ù W ├ù H in cm):**
+    *   Outer Box Dimensions: 13 cm x 10 cm x 3 cm
+*   **Packaging Template Instructions Compatible with Dieline Tools:**
+    *   **Template Type:** A standard rectangular "Tuck-End Box" or "Mailer Box" template.
+    *   **Internal Dimensions for Template:** Aim for slightly larger than the wallet itself to allow for protective tissue paper or a small fabric pouch. For example, specify internal dimensions of 12.5 cm (L) x 9.5 cm (W) x 2.5 cm (H) when using a dieline tool like templatemaker.nl.
+    *   **Material Suggestion:** 300-350gsm Kraft board or art paper with a matte laminate.
+*   **Suggested Label Layout Elements (for outer packaging or a sticker):**
+    *   `[Your Brand Name]` Logo (prominently displayed)
+    *   Product Name: Pure Leather Men's Wallet
+    *   Color: Dark Brown
+    *   Material: 100% Pure Leather
+    *   MRP (Incl. of all taxes): Γé╣XXXX.XX
+    *   Net Quantity: 1 N
+    *   Manufacturer/Packer Details: `[Your Company Name, Address, Contact Info]`
+    *   Manufacturing Date: Month/Year
+    *   Customer Care Details: Email/Phone
+    *   Barcode (EAN/UPC)
+    *   "Made in India" / "Handmade" (prominently featured)
+    *   Care Instructions (e.g., "Wipe with a dry cloth, avoid direct sunlight and moisture.")
+
+### **Step 6 ΓÇô Compliance Check (India)**
+
+*   **BIS Certification Needs:** Not typically required for standard leather wallets.
+*   **FSSAI (Food Safety and Standards Authority of India):** Not applicable, as this is not a food, supplement, or ingestible product.
+*   **Standard Labeling Requirements (Legal Metrology Act, 2009 & Rules 2011):**
+    *   **MRP (Maximum Retail Price):** Mandatory to declare on the product or packaging, including all taxes.
+    *   **Manufacturer/Packer Name and Address:** Mandatory.
+    *   **Net Quantity:** Mandatory (e.g., "1 N" for one piece).
+    *   **Date of Manufacturing/Packing:** Mandatory (Month/Year).
+    *   **Customer Care Details:** Mandatory (email and/or phone number).
+    *   **Common Name of the Commodity:** e.g., "Men's Leather Wallet".
+*   **Any Other Safety or Material Compliances:**
+    *   No specific safety certifications like ISI are generally required for leather wallets.
+    *   Ensure any dyes used are non-toxic, though this is usually implicitly covered by reputable leather suppliers.
+    *   If making claims like "eco-friendly leather," specific certifications might be needed to substantiate. Otherwise, standard leather product compliance is minimal beyond labeling.
+
+### **Step 7 ΓÇô Competitive Pricing**
+
+*   **Estimate the Average Market Price (in INR):** For genuine pure leather men's wallets in India, especially those described as "premium" and "handmade," the average market price ranges from Γé╣1200 to Γé╣2500.
+*   **Provide a Competitive Price Range:** Γé╣1499 - Γé╣2299
+*   **Recommend an Exact Selling Price:** Γé╣1899
+    *   *Reasoning:* This price point positions the wallet clearly in the premium, handmade segment without being prohibitively expensive. It leaves room for future discounts and offers a perception of good value for a pure leather, quality product.
+
+### **Step 8 ΓÇô Final Output Review**
+
+This launch package is formatted in Markdown, addressing all 8 steps with clear headings and detailed information, ready for a small seller to copy-paste and implement. The content is tailored for the Indian e-commerce market, specifically Amazon India and Flipkart, and adheres to the "AI Product Launch Assistant" persona. All aspects requested in the prompt have been covered comprehensively.

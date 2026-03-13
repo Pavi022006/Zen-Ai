@@ -1,0 +1,5 @@
+google-generativeai
+pillow
+fastapi
+uvicorn
+python-multipart
